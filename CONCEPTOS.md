@@ -1,4 +1,4 @@
-```**Getch y Getche para caracteres.**```
+```Getch y Getche para caracteres```
 
 **Getch.** Guarda la letra de una variable.
 variable_getch().
@@ -7,7 +7,7 @@ variable_getch().
 variable_getche()
 
 
-```****Gets y Getline para cadenas****```
+```Gets y Getline para cadenas```
 
 **Gets.** Guarda a una cadena de caracteres e incluye un espaciado.
 gets_s.
@@ -20,4 +20,3 @@ getline(cin, cadena)
 **cin.ignore:** Es para que no tome el espaciado en el programa. Suele pasar cuando se salta el espacio entre una pregunta y otra. 
 Lo ponemos antes de la pregunta que se salta.
 
-***
